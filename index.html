@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Marvelous as Counter-Power — Interactive Map</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#map" id="brandHome">
+        <span class="brand-mark">✦</span>
+        <span>Kateryna Antoniuk</span>
+      </a>
+      <div class="topbar-actions">
+        <span class="status"><i></i> Interactive Map</span>
+        <button class="icon-btn" id="fullscreenButton" type="button" aria-label="Toggle full screen">⛶</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="mapScreen" class="screen">
+        <div class="intro">
+          <div class="eyebrow">Magic(al) realism</div>
+          <h1 id="mainTitle">How does the marvelous become a tool against oppressive powers?</h1>
+        </div>
+
+        <div class="board">
+          <div class="tile-grid">
+            <div class="slot">
+              <button class="tile" data-location="mackandal" type="button">Butterfly – Mackandal</button>
+            </div>
+            <div class="slot">
+              <button class="tile" data-location="pale-man" type="button">Pale Man’s Banquet</button>
+            </div>
+            <div class="slot">
+              <button class="tile" data-location="vidals-mill" type="button">Vidal’s Mill</button>
+            </div>
+            <div class="slot">
+              <button class="tile" data-location="citadelle" type="button">Citadelle</button>
+            </div>
+            <div class="slot">
+              <button class="tile" data-location="sans-souci" type="button">Sans-Souci</button>
+            </div>
+            <div class="slot">
+              <button class="tile" data-location="labyrinth" type="button">Labyrinth</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="detailScreen" class="screen is-hidden">
+        <div class="detail-bar">
+          <button id="backToMap" class="text-btn" type="button">← Back to map</button>
+          <span id="detailWorld" class="detail-world">THE KINGDOM OF THIS WORLD</span>
+          <span id="detailCount" class="detail-count">01 / 06</span>
+        </div>
+
+        <div class="detail-grid">
+          <div class="viewer-col">
+            <div class="viewer-header">
+              <h1 id="detailTitle">Butterfly – Mackandal</h1>
+            </div>
+
+            <div class="frame" id="immersiveFrame">
+              <img id="mainPhoto" class="pan-img" src="" alt="" draggable="false">
+              <div id="tourLaunch" class="tour-launch is-hidden">
+                <a id="tourLaunchBtn" class="btn btn-gold" href="#" target="_blank" rel="noopener noreferrer">Open 360° Virtual Tour ↗</a>
+              </div>
+              <div class="frame-top">
+                <span id="photoCounter">01 / 01</span>
+              </div>
+              <div id="imageLoading" class="loading">Loading photo…</div>
+            </div>
+
+            <div id="viewerToolbar" class="toolbar">
+              <div class="controls">
+                <button id="zoomOut" class="circle-btn" type="button" aria-label="Zoom out">−</button>
+                <button id="resetView" class="text-btn muted" type="button">Reset view</button>
+                <button id="zoomIn" class="circle-btn" type="button" aria-label="Zoom in">+</button>
+              </div>
+              <div class="controls">
+                <button id="previousPhoto" class="pill-btn" type="button">← Photo</button>
+                <button id="nextPhoto" class="pill-btn" type="button">Photo →</button>
+              </div>
+            </div>
+
+            <div id="thumbnailStrip" class="thumbs"></div>
+          </div>
+
+          <aside class="info-col">
+            <div class="card">
+              <p id="placeholderText" class="lead"></p>
+            </div>
+
+            <div class="nav-row">
+              <button id="previousLocation" class="btn btn-light" type="button">← Previous</button>
+              <button id="nextLocation" class="btn btn-dark" type="button">Next location →</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+</body>
+</html>
